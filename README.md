@@ -18,10 +18,10 @@ Skills load when a task matches their `description`.
 
 | Skill | What it does |
 |---|---|
-| `job-search-pipeline` | Job feed from public listings, rule-based scoring, open/scam check, ATS-safe CV tailoring from a single facts file, application log. Scripts run on Python 3 (JobSpy and pypdf for the parts that need them). |
-| `second-brain-memory` | Durable agent memory in a plain markdown vault: session cards, global and project-scoped rules, threads, source-linked knowledge notes, receipts. No tooling required. |
-| `agent-orchestration` | A strong main agent plans and verifies; cheaper subagents and external CLIs do labor in the background, in worktrees, with logs and verified reports. |
-| `local-seo-outreach` | Cold outreach to small local businesses with a free one-page visibility report: audit method, message patterns, legal checklist, human approval on every send. |
+| [`job-search-pipeline`](https://github.com/eyupgulcu/job-search-pipeline) | Job feed from public listings, rule-based scoring, open/scam check, ATS-safe CV tailoring from a single facts file, application log. Scripts run on Python 3 (JobSpy and pypdf for the parts that need them). |
+| [`second-brain-memory`](https://github.com/eyupgulcu/second-brain-memory) | Durable agent memory in a plain markdown vault: session cards, global and project-scoped rules, threads, source-linked knowledge notes, receipts. No tooling required. |
+| [`agent-orchestration`](https://github.com/eyupgulcu/agent-orchestration) | A strong main agent plans and verifies; cheaper subagents and external CLIs do labor in the background, in worktrees, with logs and verified reports. |
+| [`local-seo-outreach`](https://github.com/eyupgulcu/local-seo-outreach) | Cold outreach to small local businesses with a free one-page visibility report: audit method, message patterns, legal checklist, human approval on every send. |
 
 ## Requirements and checks
 
