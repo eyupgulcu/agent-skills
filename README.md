@@ -19,7 +19,7 @@ Skills load when a task matches their `description`.
 | Skill | What it does |
 |---|---|
 | [`job-search-pipeline`](https://github.com/eyupgulcu/job-search-pipeline) | Job feed from public listings, rule-based scoring, open/scam check, ATS-safe CV tailoring from a single facts file, application log. Scripts run on Python 3 (JobSpy and pypdf for the parts that need them). |
-| [`second-brain-memory`](https://github.com/eyupgulcu/second-brain-memory) | Durable agent memory in a plain markdown vault: size-budgeted session-start load, one-line global and project-scoped rules, per-session cards safe for parallel sessions, threads, source-linked knowledge notes, receipts, verbatim archiving with a decision log. Optional stdlib-only `brain.py`. |
+| [`second-brain-memory`](https://github.com/eyupgulcu/second-brain-memory) | Durable agent memory in a plain markdown vault: size-budgeted session-start load, one-line global and project-scoped rules, per-session cards safe for parallel sessions, threads, source-linked knowledge notes, receipts, verbatim archiving with a decision log. Optional stdlib-only `brain.py` (prompt-time search, safe edits, receipts, tasks, sync, doctor, update). |
 | [`agent-orchestration`](https://github.com/eyupgulcu/agent-orchestration) | A strong main agent plans and verifies; cheaper subagents and external CLIs do labor in the background, in worktrees, with logs and verified reports. |
 | [`local-seo-outreach`](https://github.com/eyupgulcu/local-seo-outreach) | Cold outreach to small local businesses with a free one-page visibility report: audit method, message patterns, legal checklist, human approval on every send. |
 
@@ -27,7 +27,7 @@ Skills load when a task matches their `description`.
 
 - `job-search-pipeline`: Python 3.10+, `pip install python-jobspy pypdf`. Each script has `--selftest` or
   `--help`. Personal data goes in `facts.md` (git-ignored), never in the repo.
-- `second-brain-memory`: optional `scripts/brain.py` on Python 3.8+, standard library only; `selftest` included.
+- `second-brain-memory`: optional `scripts/brain.py` on Python 3.8+, standard library only (git for sync and update); `selftest` included.
 - The other skills are text only.
 
 ## License
